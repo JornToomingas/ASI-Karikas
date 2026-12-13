@@ -1,16 +1,16 @@
 # Tehisintellekti kasutamine
 
-Kui kasutasid tehisintellekti abi, siis faili **prompts.md** kopeeri enda antud promptid ja keelemudeli vastused.
-
-See fail **ai-usage/README.md** täida ära vastavalt enda kasutamisele.
-
 ## Kasutatud tööriistad
-Näiteks ChatGPT, GitHub Copilot või Cursor. Kui ei kasutanud, siis piisab lausest "Tehisintellekti abi ei kasutatud".
+
+- ChatGPT
 
 ## Milleks kasutasin?
-Näiteks ideede leidmiseks, koodi kirjutamiseks, vigade
-lahendamiseks või dokumentatsiooni koostamiseks.
+
+Kasutasin AI-d töö tegemise käigus abivahendina. Küsisin abi mikrokontrolleri simulaatori funktsioonide kasutamise, koodi näidete ja kompileerimisega seotud probleemide kohta.
+
+AI abil saadud lahendused kompileerisin ja testisin ise simulaatoris ning kontrollisin, kas need töötavad ootuspäraselt.
 
 ## Peamised mõjutatud osad
-Nimeta olulisemad failid või funktsioonid, mille loomisel
-kasutasid tehisintellekti abi.
+
+- `microcontroller_simulator_3.3/ex1.c` – RGB LED-i juhtimine ja nuppude sisendi kontrollimine.
+- `ai-usage/prompts.md` – AI-le esitatud küsimuste ja saadud vastuste dokumenteerimine.
